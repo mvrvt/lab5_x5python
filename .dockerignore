@@ -1,0 +1,7 @@
+# TODO: исключите .git, .venv, __pycache__, *.pyc, .env
+
+.git
+.venv
+__pycache__
+*.pyc
+.env
